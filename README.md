@@ -4,7 +4,7 @@
 
 正在寻找工业设计、交互设计与体验设计方向的实习与工作机会。
 
-**[个人主页](https://github.com/lingyuequn) · [项目导航](#项目导航) · [打开作品集网站](https://lingyuequn-portfolio.pages.dev/)**
+**[个人主页](https://github.com/lingyuequn) · [项目导航](#项目导航) · [个人作品集](https://lingyuequn-portfolio.pages.dev/)**
 
 ## 项目导航
 
