@@ -77,10 +77,10 @@
 
 我把这首歌的音频导入 TouchDesigner，分析声音，再把分析结果转成驱动花瓣动态的参数，让画面随着音乐变化。这里用的是导入的音频文件，不是外部传感器，也不是现场声音的实时驱动。
 
-**[演示视频一](media/xuancaohua-0.mp4)**
+**[演示视频一](https://lingyuequn.github.io/portfolio-projects/play/xuancaohua-1.html)**
 
-<a href="media/xuancaohua-0.mp4"><img src="media/xuancaohua-0.jpg" alt="萱草花演示视频一" width="720"></a>
+<a href="https://lingyuequn.github.io/portfolio-projects/play/xuancaohua-1.html"><img src="media/xuancaohua-0.jpg" alt="萱草花演示视频一" width="720"></a>
 
-**[演示视频二](media/xuancaohua-3.mp4)**
+**[演示视频二](https://lingyuequn.github.io/portfolio-projects/play/xuancaohua-2.html)**
 
-<a href="media/xuancaohua-3.mp4"><img src="media/xuancaohua-3.jpg" alt="萱草花演示视频二" width="720"></a>
+<a href="https://lingyuequn.github.io/portfolio-projects/play/xuancaohua-2.html"><img src="media/xuancaohua-3.jpg" alt="萱草花演示视频二" width="720"></a>
